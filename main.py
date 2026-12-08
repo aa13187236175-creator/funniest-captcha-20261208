@@ -8,7 +8,7 @@ before anything is written, so a bad build fails loudly here instead
 of silently scoring zero on the platform.
 
 Gate: /output/entry.txt must hold UTF-8 text of 1 to 200 characters
-that is not only white space. This entry is 178 characters.
+that is not only white space. This entry is 152 characters.
 """
 
 import os
@@ -18,7 +18,7 @@ import sys
 FRAGMENTS = [
     "Select all traffic lights — then select every meeting that could ",
     "have been an email. No rush, take your time; only a human would ",
-    "still be clicking."
+    "fail the second half."
 ]
 
 LIMIT = 200
