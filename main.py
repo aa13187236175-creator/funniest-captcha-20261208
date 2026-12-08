@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Write the revised CAPTCHA line: the traffic-light test with a meeting twist.
+"""Write the CAPTCHA line: the challenge that grades humans on their meetings.
 
-The entry is assembled from short fragments and checked against the
-sealed scorer's gate before anything is written, so a bad build fails
-loudly here instead of silently scoring zero on the platform.
+One line spoken by the CAPTCHA itself — polite, suspicious, faintly
+smug — turning its own test back on the human. The entry is assembled
+from short fragments and checked against the sealed scorer's gate
+before anything is written, so a bad build fails loudly here instead
+of silently scoring zero on the platform.
 
 Gate: /output/entry.txt must hold UTF-8 text of 1 to 200 characters
-that is not only white space. This entry is 167 characters.
+that is not only white space. This entry is 178 characters.
 """
 
 import os
@@ -14,9 +16,9 @@ import sys
 
 # Short fragments, one idea each, joined into the single entry line.
 FRAGMENTS = [
-    "Select all traffic lights. Now select all meetings that could have been ",
-    "emails. Trick question — there are none, and only a human would laugh ",
-    "instead of keep clicking."
+    "Select all traffic lights — then select every meeting that could ",
+    "have been an email. No rush, take your time; only a human would ",
+    "still be clicking."
 ]
 
 LIMIT = 200
